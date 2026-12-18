@@ -6,7 +6,7 @@ CrisisLens is an NLP-based system designed to analyze crisis-related social medi
 
 The system follows a **two-stage classification approach** to filter irrelevant messages and identify the type of humanitarian information being shared. It also uses confidence-based predictions and cosine similarity to support more meaningful message analysis.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Identify relevant crisis-related messages from social media.
 - Filter out unrelated or irrelevant content.
